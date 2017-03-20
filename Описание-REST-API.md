@@ -27,7 +27,7 @@ Version 1.0
     keywords?name=...
     /rest/admin/person/{id}/       PUT          Обновляет ключевое слово личности с id. В качестве параметра передается строка с ключевым словом. Имя параметра name
     keywords/{id}?name=...
-    /rest/admin/person/{id}/      DELETE       Удаляет ключевое слово личности с id.
+    /rest/admin/person/{id}/       DELETE       Удаляет ключевое слово личности с id.
     keywords/{id}
 
 
