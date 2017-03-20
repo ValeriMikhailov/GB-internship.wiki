@@ -9,7 +9,7 @@ Version 1.0
     URL                           HTTP Method  Operation
     /rest/user/{siteID}            GET          Возвращает общую статистику по сайту в виде массива объектов[{"siteId":1,"personName":"Жириновский","rank":206}, {"siteId":1,"personName":"Медведев","rank":226}]
     /rest/user/persons             GET          Возвращает список всех пользователей в виде массива объектов [{"id":3,"name":"Жириновский"},{"id":4,"name":"Зюганов"},{"id":2,"name":"Медведев"},{"id":1,"name":"Путин"}]
-    /rest/contacts                 POST         Adds a new contact and return it with an id attribute added
+    /rest//user/sites              GET          Возвращает список всех пользователей в виде массива объектов [{"id":1,"name":"somewhere1.com"},{"id":2,"name":"somewhere2.com"},{"id":3,"name":"life.org"},{"id":5,"name":"life.ru"}]
     /rest/contacts/:id             PUT          Updates the contact with id of :id
     /rest/contacts/:id             PATCH        Partially updates the contact with id of :id
     /rest/contacts/:id             DELETE       Deletes the contact with id of :id
