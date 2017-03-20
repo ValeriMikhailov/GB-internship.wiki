@@ -14,10 +14,10 @@ Version 1.0
     /between?start=2010-03-07&end=...           в качестве параметров запроса принимаются даты в формате YYYY-MM-dd.Имена параметров start(начальная дата) и end(конечная дата)
 
     /rest/admin/person/{id}        GET          Возвращает имя личности по заданному id в виде {"id":1,"name":"Путин"}
-    /rest/contacts/:id             DELETE       Deletes the contact with id of :id
-
-    /rest/contacts/:id/star        PUT          Adds to favorites  the contact with id of :id
-    /rest/contacts/:id/star        DELETE       Removes from favorites  the contact with id of :id
+    /rest/admin/person?name=...    POST         Создает личность и возвращает его id. В качестве параметра передается строка с именем личности. Имя параметра name
+    /rest/admin/person             PUT          Обновляет имя личности по заданному id В качестве параметра передается строка с именем личности. Имя параметра name
+    /{id}?name=...        
+    /rest/admin/person/{id}        DELETE       Удаляет личность по заданному id.
 
     /api/contacts/:id/notes       GET          Returns the notes for the contact with id of :id
     /api/contacts/:id/notes/:nid  GET          Returns the note with id of :nid for the contact with id of :id
