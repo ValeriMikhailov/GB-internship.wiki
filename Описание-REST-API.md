@@ -1,14 +1,14 @@
 Version 1.0
 ===============
 
-Данное api предназначено для взаимодействия с rest сервисом, который транслирует запросы от Мобильного и Десктопного интерфейсов пользователя, в SQL запросы к базе данных. Результат, полученный от запроса, передает обратно Мобильному и Десктопному интерфейсу.
+Данное api предназначено для взаимодействия с rest сервисом, который транслирует запросы от Мобильного и Десктопного интерфейсов пользователя, в SQL запросы к базе данных. Результат, полученный от запроса, передает обратно Мобильному и Десктопному интерфейсу в форме json.
 
 
 ## Ресурсы и запросы
 
     URL                           HTTP Method  Operation
-    /rest/contacts                 GET          Returns an array of contacts
-    /rest/contacts/:id             GET          Returns the contact with id of :id
+    /rest/user/{siteID}            GET          Возвращает общую статистику по сайту в виде массива объектов[{"siteId":1,"personName":"Жириновский","rank":206}, {"siteId":1,"personName":"Медведев","rank":226}]
+    /rest/user/persons             GET          Возвращает список всех пользователей в виде массива объектов [{"id":3,"name":"Жириновский"},{"id":4,"name":"Зюганов"},{"id":2,"name":"Медведев"},{"id":1,"name":"Путин"}]
     /rest/contacts                 POST         Adds a new contact and return it with an id attribute added
     /rest/contacts/:id             PUT          Updates the contact with id of :id
     /rest/contacts/:id             PATCH        Partially updates the contact with id of :id
