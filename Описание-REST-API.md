@@ -15,13 +15,16 @@ Version 1.0
 
     /rest/admin/person/{id}        GET          Возвращает имя личности по заданному id в виде {"id":1,"name":"Путин"}
     /rest/admin/person?name=...    POST         Создает личность и возвращает его id. В качестве параметра передается строка с именем личности. Имя параметра name
-    /rest/admin/person             PUT          Обновляет имя личности по заданному id В качестве параметра передается строка с именем личности. Имя параметра name
-    /{id}?name=...        
+    /rest/admin/person/            PUT          Обновляет имя личности по заданному id В качестве параметра передается строка с именем личности. Имя параметра name
+    {id}?name=...        
     /rest/admin/person/{id}        DELETE       Удаляет личность по заданному id.
 
-    /api/contacts/:id/notes       GET          Returns the notes for the contact with id of :id
-    /api/contacts/:id/notes/:nid  GET          Returns the note with id of :nid for the contact with id of :id
-    /api/contacts/:id/notes       POST         Adds a new note for the contact with id of :id
+    /rest/admin/person/{id}/       GET          Возвращает ключевые слова личности в виде массива объектов [{"id":1,"name":"Путина"},{"id":2,"name":"Путинy"},{"id":3,"name":"Путиным"},{"id":4,"name":"Путине"}]
+    keywords
+    /rest/admin/person/{id}/       POST         Создает ключевое слово личности с id. В качестве параметра передается строка с ключевым словом. Имя параметра name
+    keywords?name=...
+    /rest/admin/person/{id}/       PUT          Обновляет ключевое слово личности с id. В качестве параметра передается строка с ключевым словом. Имя параметра name
+    keywords/{id}?name=...
     /api/contacts/:id/notes/:nid  PUT          Updates the note with id if :nid for the contact with id of :id
     /api/contacts/:id/notes/:nid  PATCH        Partially updates the note with id of :nid for the contact with id of :id
     /api/contacts/:id/notes/:nid  DELETE       Deletes the note with id of :nid for the contact with id of :id
