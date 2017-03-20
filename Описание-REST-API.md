@@ -6,12 +6,14 @@ Version 1.0
 
 ## Ресурсы и запросы
 
-    URL                           HTTP Method  Operation
+    URL                            HTTP Метод   Операция
     /rest/user/{siteID}            GET          Возвращает общую статистику по сайту в виде массива объектов[{"siteId":1,"personName":"Жириновский","rank":206}, {"siteId":1,"personName":"Медведев","rank":226}]
     /rest/user/persons             GET          Возвращает список всех пользователей в виде массива объектов [{"id":3,"name":"Жириновский"},{"id":4,"name":"Зюганов"},{"id":2,"name":"Медведев"},{"id":1,"name":"Путин"}]
-    /rest//user/sites              GET          Возвращает список всех пользователей в виде массива объектов [{"id":1,"name":"somewhere1.com"},{"id":2,"name":"somewhere2.com"},{"id":3,"name":"life.org"},{"id":5,"name":"life.ru"}]
-    /rest/contacts/:id             PUT          Updates the contact with id of :id
-    /rest/contacts/:id             PATCH        Partially updates the contact with id of :id
+    /rest/user/sites               GET          Возвращает список всех пользователей в виде массива объектов [{"id":1,"name":"somewhere1.com"},{"id":2,"name":"somewhere2.com"},{"id":3,"name":"life.org"}]
+    /rest/user/{siteID}/{personID} GET          Возвращает ежедневную статистику в виде массива объектов [{"date":"2010-03-17","countNewPages":2},{"date":"2010-05-17","countNewPages":9}]
+    /between?start=2010-03-07&end=...           в качестве параметров запроса принимаются даты в формате YYYY-MM-dd.Имена параметров start(начальная дата) и end(конечная дата)
+
+    /rest/admin/person/{id}        GET          Возвращает имя личности по заданному id в виде {"id":1,"name":"Путин"}
     /rest/contacts/:id             DELETE       Deletes the contact with id of :id
 
     /rest/contacts/:id/star        PUT          Adds to favorites  the contact with id of :id
